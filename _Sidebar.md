@@ -1,1 +1,1 @@
-Test
+Proceso de recepción de tickets.
