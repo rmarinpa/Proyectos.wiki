@@ -22,6 +22,8 @@ La ruta del receive es:
 
 Ya copiados los archivos a la carpeta, debemos dirigirnos a Ejecutar `WIN + R` y escribir Receive.
 
+![](https://i.imgur.com/X7VrQ9m.jpg)
+
 Con eso, nos saltará una pantalla de cmd, debemos esperar que los paquetes se procesen dentro del receive, si está todo correcto, nos mostrará la información de los archivos procesados y se cerrará automáticamente la pantalla.
 
 > Nota: Si los paquetes no se eliminan de la carpeta, significa que faltan paquetes anteriores por procesar. 
