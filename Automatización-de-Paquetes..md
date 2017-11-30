@@ -4,7 +4,7 @@ Para poder realizar la subida de paquetes, debemos dirigirnos a la siguiente rut
 
 Ejecutar el archivo bat llamado "Menu.bat"
 
-> Nota: El programa, rescata 
+> Nota: El programa, rescata la información del ultimo paquete generados que tienen extensión .MPZ y los deposita localmente en la carpeta de la tienda correspondiente ubicada en la misma dirección, luego de eso, sube al FTP 192.168.0.240 el archivo con extensión MPZ y lo baja en la tienda correspondiente, con una tarea programada que dispone la tienda. 
 
 Nos saltará la siguiente ventana:
 
