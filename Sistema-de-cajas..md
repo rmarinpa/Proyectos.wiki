@@ -1,4 +1,6 @@
-EL sistema de cajas, se encuentra en el servidor `192.168.0.249`
+El sistema de cajas, se encuentra en el servidor `192.168.0.249` en la ruta `C:\micros`
+
+El sistema de cajas rescata la información que genera el sales transfers y la guarda en la ruta C:\temp\micros
 
 ![](https://i.imgur.com/bWUdSOf.jpg)
 
