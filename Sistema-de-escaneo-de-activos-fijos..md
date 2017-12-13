@@ -1,6 +1,6 @@
 En este articulo, veremos como podemos leer e insertar, códigos de barras de activos fijos en una plantilla Excel predeterminada.
 
-Usaremos la aplicación llamada ScannPet, la podemos descargar desde la Play Store
+Usaremos la aplicación llamada ScannPet, la podemos descargar desde la Play Store, esta aplicación tiene un tamaño de 13.13KB
 
 ![](https://i.imgur.com/dMFVs2e.png)
 
