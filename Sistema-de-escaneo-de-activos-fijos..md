@@ -34,10 +34,21 @@ Se mostrará todo los datos que contiene el archivo.
 
 Seleccionamos la columna que deseamos escanear, en este caso, la plantilla se editó para que solamente se pueda escanear en el apartado de Código de Barra
 
-![](https://i.imgur.com/lNfSL2k.png)
-
 Pulsamos el icono con el código de barra y procedemos a escanear el codigo.
+
+![](https://i.imgur.com/uORWWKw.png)
 
 Como se muestra, la etiqueta ha sido escaneada, y registrada.
 
-![](https://i.imgur.com/uORWWKw.png)
+![](https://i.imgur.com/lNfSL2k.png)
+
+El programa, registra y guarda automáticamente los cambios realizados en la plantilla.
+
+Cuando terminemos de escanear, volvemos atrás. 
+
+Para poder enviar el archivo, mantenemos pulsado en el nombre del archivo y se nos mostrará las opciones.
+
+![](https://i.imgur.com/3cEMQG6.png)
+
+Tenemos la posibilidad de compartir el archivo por Correo, Dropbox, Google Drive, etc.
+
