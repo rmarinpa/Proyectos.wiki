@@ -1,4 +1,3 @@
-
 Accedemos a la POS y nos dirigimos a la sección de cupón.
 
 ![](https://i.imgur.com/oB7zHWN.jpg)
