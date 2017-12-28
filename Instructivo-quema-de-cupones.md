@@ -1,8 +1,8 @@
+# Instructivo quema de cupones
 
 Accedemos a la POS y nos dirigimos a la sección de cupón.
 
 ![](https://i.imgur.com/oB7zHWN.jpg)
-
 
 Nos dirigimos al número 1 Consulta de cupón, para poder ingresar el código. 
 
@@ -25,21 +25,22 @@ El cupón se quemará e imprimirá la boleta, junto con un voucher, con la infor
 
 Estando el cupón quemado, la terminal estará lista para recibir otro.
 
+---
 
+# Errores detectados.
 
-
-Errores detectados.
 Motivo: Número de cupón ya se encuentra quemado o no existe.
 Solución: Ingresar otro código diferente. Código quemado no podrá ser utilizado.
 
- 
+![](https://i.imgur.com/C7gkElK.jpg)
 
 Motivo: PinPad no se encuentra conectado a la terminal.
 Solución: Conectar PinPad a la terminal.
 
- 
+![](https://i.imgur.com/VT4TBtg.jpg)
+
 Motivo: Sucursal no se encuentra disponible para validar cupón.
 Solución: Validar cupón con área de marketing.
 
- 
+ ![](https://i.imgur.com/8rkjAst.jpg)
 
