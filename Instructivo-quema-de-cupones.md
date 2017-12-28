@@ -1,4 +1,3 @@
-# Instructivo quema de cupones
 
 Accedemos a la POS y nos dirigimos a la sección de cupón.
 
