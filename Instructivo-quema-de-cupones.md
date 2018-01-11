@@ -40,5 +40,11 @@ Solución: Conectar PinPad a la terminal.
 Motivo: Sucursal no se encuentra disponible para validar cupón.
 Solución: Validar cupón con área de marketing.
 
- ![](https://i.imgur.com/8rkjAst.jpg)
+![](https://i.imgur.com/8rkjAst.jpg)
 
+Errores detectados Multicaja.
+Error 101: Cupón no valido.
+Error 102: Cupón ya validado.
+Error 103: Cupón no coincide con este país
+Error 104: Pos no registrado
+Error 106: Pos no habilitado para validar cupón.
