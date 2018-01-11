@@ -43,6 +43,7 @@ Solución: Validar cupón con área de marketing.
 ![](https://i.imgur.com/8rkjAst.jpg)
 
 Errores detectados Multicaja.
+-------------------------
 Error 101: Cupón no valido.
 Error 102: Cupón ya validado.
 Error 103: Cupón no coincide con este país
